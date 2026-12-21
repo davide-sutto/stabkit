@@ -1,0 +1,4 @@
+.coverage
+/src/stabkit.egg-info
+/src/stabkit/__pycache__
+/tests/__pycache__
