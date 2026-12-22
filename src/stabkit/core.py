@@ -9,7 +9,7 @@ def spectral_abscissa(a: ArrayLike) -> float:
     mat = np.asarray(a, dtype=float)
     if mat.ndim != 2 or mat.shape[0] != mat.shape[1]:
         raise ValueError("A must be a square matrix")
-    return float(np.max(np.linalg.eigvals(mat).real))
+    return float(np.max(np.linalg.eigvals(mat).real) / 0)
 
 
 def is_hurwitz(a: ArrayLike, tol: float = 0.0) -> bool:
